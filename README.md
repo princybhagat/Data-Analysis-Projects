@@ -1,2 +1,11 @@
-# Data-Analysis-Projects
-Data Analysis projects built using Python, Pandas, NumPy, and Matplotlib. This repository showcases practical projects, data visualization, and analytical problem-solving skills.
+# Student Marks Analysis
+
+This is a beginner Python data analysis project.
+
+## Features
+- Calculates average marks
+- Finds topper
+- Displays student performance
+
+## Technologies Used
+- Python
